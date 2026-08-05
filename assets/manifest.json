@@ -1,0 +1,231 @@
+{
+  "projects": {
+    "skyline": [
+      "assets/img/projects/skyline-01.jpg",
+      "assets/img/projects/skyline-02.jpg",
+      "assets/img/projects/skyline-03.jpg",
+      "assets/img/projects/skyline-04.jpg",
+      "assets/img/projects/skyline-05.jpg",
+      "assets/img/projects/skyline-06.jpg",
+      "assets/img/projects/skyline-07.jpg",
+      "assets/img/projects/skyline-08.jpg",
+      "assets/img/projects/skyline-09.jpg",
+      "assets/img/projects/skyline-10.jpg",
+      "assets/img/projects/skyline-11.jpg",
+      "assets/img/projects/skyline-12.jpg",
+      "assets/img/projects/skyline-13.jpg",
+      "assets/img/projects/skyline-14.jpg",
+      "assets/img/projects/skyline-15.jpg",
+      "assets/img/projects/skyline-16.jpg",
+      "assets/img/projects/skyline-17.jpg",
+      "assets/img/projects/skyline-18.jpg",
+      "assets/img/projects/skyline-19.jpg"
+    ],
+    "piazza": [
+      "assets/img/projects/piazza-01.jpg",
+      "assets/img/projects/piazza-02.jpg",
+      "assets/img/projects/piazza-03.jpg",
+      "assets/img/projects/piazza-04.jpg",
+      "assets/img/projects/piazza-05.jpg",
+      "assets/img/projects/piazza-06.jpg",
+      "assets/img/projects/piazza-07.jpg",
+      "assets/img/projects/piazza-08.jpg",
+      "assets/img/projects/piazza-09.jpg",
+      "assets/img/projects/piazza-10.jpg",
+      "assets/img/projects/piazza-11.jpg",
+      "assets/img/projects/piazza-12.jpg"
+    ],
+    "molifornia": [
+      "assets/img/projects/molifornia-01.jpg",
+      "assets/img/projects/molifornia-02.jpg",
+      "assets/img/projects/molifornia-03.jpg",
+      "assets/img/projects/molifornia-04.jpg",
+      "assets/img/projects/molifornia-05.jpg",
+      "assets/img/projects/molifornia-06.jpg",
+      "assets/img/projects/molifornia-07.jpg",
+      "assets/img/projects/molifornia-08.jpg",
+      "assets/img/projects/molifornia-09.jpg"
+    ],
+    "beidaihe-diamond": [
+      "assets/img/projects/beidaihe-diamond-01.jpg",
+      "assets/img/projects/beidaihe-diamond-02.jpg",
+      "assets/img/projects/beidaihe-diamond-03.jpg",
+      "assets/img/projects/beidaihe-diamond-04.jpg",
+      "assets/img/projects/beidaihe-diamond-05.jpg",
+      "assets/img/projects/beidaihe-diamond-06.jpg",
+      "assets/img/projects/beidaihe-diamond-07.jpg",
+      "assets/img/projects/beidaihe-diamond-08.jpg",
+      "assets/img/projects/beidaihe-diamond-09.jpg",
+      "assets/img/projects/beidaihe-diamond-10.jpg"
+    ],
+    "bac-hangzhou": [
+      "assets/img/projects/bac-hangzhou-01.jpg",
+      "assets/img/projects/bac-hangzhou-02.jpg",
+      "assets/img/projects/bac-hangzhou-03.jpg",
+      "assets/img/projects/bac-hangzhou-04.jpg",
+      "assets/img/projects/bac-hangzhou-05.jpg",
+      "assets/img/projects/bac-hangzhou-06.jpg",
+      "assets/img/projects/bac-hangzhou-07.jpg",
+      "assets/img/projects/bac-hangzhou-08.jpg",
+      "assets/img/projects/bac-hangzhou-09.jpg",
+      "assets/img/projects/bac-hangzhou-10.jpg"
+    ],
+    "dior-show": [
+      "assets/img/projects/dior-show-02.jpg",
+      "assets/img/projects/dior-show-03.jpg",
+      "assets/img/projects/dior-show-04.jpg",
+      "assets/img/projects/dior-show-05.jpg",
+      "assets/img/projects/dior-show-06.jpg",
+      "assets/img/projects/dior-show-07.jpg",
+      "assets/img/projects/dior-show-08.jpg",
+      "assets/img/projects/dior-show-09.jpg",
+      "assets/img/projects/dior-show-10.jpg",
+      "assets/img/projects/dior-show-11.jpg",
+      "assets/img/projects/dior-show-12.jpg",
+      "assets/img/projects/dior-show-13.jpg",
+      "assets/img/projects/dior-show-14.jpg",
+      "assets/img/projects/dior-show-15.jpg",
+      "assets/img/projects/dior-show-16.jpg"
+    ],
+    "yuehua-beijing": [
+      "assets/img/projects/yuehua-beijing-01.jpg",
+      "assets/img/projects/yuehua-beijing-02.jpg",
+      "assets/img/projects/yuehua-beijing-03.jpg",
+      "assets/img/projects/yuehua-beijing-04.jpg",
+      "assets/img/projects/yuehua-beijing-05.jpg",
+      "assets/img/projects/yuehua-beijing-06.jpg",
+      "assets/img/projects/yuehua-beijing-07.jpg",
+      "assets/img/projects/yuehua-beijing-08.jpg",
+      "assets/img/projects/yuehua-beijing-09.jpg",
+      "assets/img/projects/yuehua-beijing-10.jpg",
+      "assets/img/projects/yuehua-beijing-11.jpg",
+      "assets/img/projects/yuehua-beijing-12.jpg"
+    ],
+    "space-station": [
+      "assets/img/projects/space-station-01.jpg",
+      "assets/img/projects/space-station-02.jpg",
+      "assets/img/projects/space-station-03.jpg",
+      "assets/img/projects/space-station-04.jpg",
+      "assets/img/projects/space-station-05.jpg",
+      "assets/img/projects/space-station-06.jpg",
+      "assets/img/projects/space-station-07.jpg",
+      "assets/img/projects/space-station-08.jpg",
+      "assets/img/projects/space-station-09.jpg"
+    ],
+    "factory": [
+      "assets/img/projects/factory-01.jpg",
+      "assets/img/projects/factory-02.jpg",
+      "assets/img/projects/factory-03.jpg",
+      "assets/img/projects/factory-04.jpg",
+      "assets/img/projects/factory-05.jpg",
+      "assets/img/projects/factory-06.jpg",
+      "assets/img/projects/factory-07.jpg",
+      "assets/img/projects/factory-08.jpg",
+      "assets/img/projects/factory-09.jpg",
+      "assets/img/projects/factory-10.jpg",
+      "assets/img/projects/factory-11.jpg"
+    ],
+    "city-wave": [
+      "assets/img/projects/city-wave-01.jpg",
+      "assets/img/projects/city-wave-02.jpg",
+      "assets/img/projects/city-wave-03.jpg",
+      "assets/img/projects/city-wave-04.jpg",
+      "assets/img/projects/city-wave-05.jpg",
+      "assets/img/projects/city-wave-06.jpg",
+      "assets/img/projects/city-wave-07.jpg",
+      "assets/img/projects/city-wave-08.jpg",
+      "assets/img/projects/city-wave-09.jpg",
+      "assets/img/projects/city-wave-10.jpg",
+      "assets/img/projects/city-wave-11.jpg",
+      "assets/img/projects/city-wave-12.jpg",
+      "assets/img/projects/city-wave-13.jpg",
+      "assets/img/projects/city-wave-14.jpg",
+      "assets/img/projects/city-wave-15.jpg"
+    ],
+    "candy-box": [
+      "assets/img/projects/candy-box-01.jpg",
+      "assets/img/projects/candy-box-02.jpg",
+      "assets/img/projects/candy-box-03.jpg",
+      "assets/img/projects/candy-box-04.jpg",
+      "assets/img/projects/candy-box-05.jpg",
+      "assets/img/projects/candy-box-06.jpg",
+      "assets/img/projects/candy-box-07.jpg",
+      "assets/img/projects/candy-box-08.jpg",
+      "assets/img/projects/candy-box-09.jpg"
+    ],
+    "more-skatepark": [
+      "assets/img/projects/more-skatepark-01.jpg",
+      "assets/img/projects/more-skatepark-02.jpg",
+      "assets/img/projects/more-skatepark-03.jpg",
+      "assets/img/projects/more-skatepark-04.jpg",
+      "assets/img/projects/more-skatepark-05.jpg",
+      "assets/img/projects/more-skatepark-06.jpg",
+      "assets/img/projects/more-skatepark-07.jpg",
+      "assets/img/projects/more-skatepark-08.jpg"
+    ],
+    "lakeside": [
+      "assets/img/projects/lakeside-01.jpg",
+      "assets/img/projects/lakeside-02.jpg",
+      "assets/img/projects/lakeside-03.jpg",
+      "assets/img/projects/lakeside-04.jpg",
+      "assets/img/projects/lakeside-05.jpg",
+      "assets/img/projects/lakeside-06.jpg",
+      "assets/img/projects/lakeside-07.jpg"
+    ],
+    "maven-expo": [
+      "assets/img/projects/maven-expo-01.jpg",
+      "assets/img/projects/maven-expo-02.jpg",
+      "assets/img/projects/maven-expo-03.jpg",
+      "assets/img/projects/maven-expo-04.jpg",
+      "assets/img/projects/maven-expo-05.jpg",
+      "assets/img/projects/maven-expo-06.jpg",
+      "assets/img/projects/maven-expo-07.jpg"
+    ]
+  },
+  "designhub": {
+    "tongqu-park": [
+      "assets/img/designhub/dh-tongqu-park-01.jpg",
+      "assets/img/designhub/dh-tongqu-park-02.jpg",
+      "assets/img/designhub/dh-tongqu-park-03.jpg",
+      "assets/img/designhub/dh-tongqu-park-04.jpg",
+      "assets/img/designhub/dh-tongqu-park-05.jpg",
+      "assets/img/designhub/dh-tongqu-park-06.jpg"
+    ],
+    "zhuyuan-green": [
+      "assets/img/designhub/dh-zhuyuan-green-01.jpg",
+      "assets/img/designhub/dh-zhuyuan-green-02.jpg",
+      "assets/img/designhub/dh-zhuyuan-green-03.jpg",
+      "assets/img/designhub/dh-zhuyuan-green-04.jpg",
+      "assets/img/designhub/dh-zhuyuan-green-05.jpg",
+      "assets/img/designhub/dh-zhuyuan-green-06.jpg",
+      "assets/img/designhub/dh-zhuyuan-green-07.jpg"
+    ],
+    "bangladesh": [
+      "assets/img/designhub/dh-bangladesh-01.jpg",
+      "assets/img/designhub/dh-bangladesh-02.jpg",
+      "assets/img/designhub/dh-bangladesh-03.jpg",
+      "assets/img/designhub/dh-bangladesh-04.jpg",
+      "assets/img/designhub/dh-bangladesh-05.jpg"
+    ],
+    "zhengzhou-provence": [
+      "assets/img/designhub/dh-zhengzhou-provence-01.jpg",
+      "assets/img/designhub/dh-zhengzhou-provence-02.jpg",
+      "assets/img/designhub/dh-zhengzhou-provence-03.jpg",
+      "assets/img/designhub/dh-zhengzhou-provence-04.jpg",
+      "assets/img/designhub/dh-zhengzhou-provence-05.jpg"
+    ],
+    "hunan-moon-island": [
+      "assets/img/designhub/dh-hunan-moon-island-01.jpg"
+    ]
+  },
+  "featured": [
+    "assets/img/featured/hero-01.jpg",
+    "assets/img/featured/hero-02.jpg",
+    "assets/img/featured/hero-03.jpg",
+    "assets/img/featured/hero-04.jpg",
+    "assets/img/featured/hero-05.jpg",
+    "assets/img/featured/hero-06.jpg",
+    "assets/img/featured/hero-07.jpg"
+  ],
+  "logo": "assets/img/logo-white.png"
+}
