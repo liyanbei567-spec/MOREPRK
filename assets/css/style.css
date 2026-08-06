@@ -157,7 +157,7 @@ header.fixed .menu > li > a{height:70px;line-height:70px}
 #home3{background:var(--black);padding:0 0 20px 0}
 #home3 .col{display:inline-block;vertical-align:top;float:left}
 #home3 .img{
-  width:100%;height:100%;background-repeat:no-repeat;background-position:50% 50%;background-size:cover;
+  width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block;
 }
 
 /* 图片块 hover 效果 */
@@ -288,7 +288,7 @@ header.fixed .menu > li > a{height:70px;line-height:70px}
 #projlist .proj:hover{transform:translateY(-4px)}
 #projlist .proj .proj__img{overflow:hidden;height:230px}
 #projlist .proj .proj__img .img{
-  width:100%;height:100%;background-size:cover;background-position:50% 50%;
+  width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block;
   transition:transform .8s ease;
 }
 #projlist .proj:hover .proj__img .img{transform:scale(1.06)}

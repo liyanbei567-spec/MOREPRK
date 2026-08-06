@@ -19,20 +19,30 @@
   }
 })();
 
-/* ---------- 首页 Hero 轮播 ---------- */
+/* ---------- 首页 Hero 轮播（按需加载） ---------- */
 (function(){
   var slides=document.querySelectorAll('#home1 .hero-slide');
   var dots=document.querySelectorAll('#home1 .hero-dots button');
   if(slides.length<2) return;
-  var i=0,timer=null;
+  var i=0,timer=null,loaded={0:true};
+  function loadSlide(n){
+    if(!loaded[n]){
+      var bg=slides[n].getAttribute('data-bg');
+      if(bg){slides[n].style.backgroundImage='url('+bg+')'; loaded[n]=true;}
+    }
+  }
   function go(n){
     slides[i].classList.remove('on'); if(dots[i]) dots[i].classList.remove('on');
     i=(n+slides.length)%slides.length;
+    loadSlide(i); // 当前页
+    var next=(i+1)%slides.length; loadSlide(next); // 预加载下一页
     slides[i].classList.add('on');
     if(dots[i]) dots[i].classList.add('on');
   }
   function play(){ timer=setInterval(function(){go(i+1)},5600); }
   function reset(){ clearInterval(timer); play(); }
+  // 预加载第 2 张
+  loadSlide(1);
   dots.forEach(function(d,n){ d.addEventListener('click',function(){go(n);reset();}); });
   play();
 })();
