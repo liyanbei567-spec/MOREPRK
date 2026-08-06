@@ -89,14 +89,22 @@
       <div class="col col2">
         <div class="park_cont park_video">
             <video muted loop playsinline preload="none" poster="assets/img/projects/skyline-02.jpg">
-              <source src="assets/video/home-piazza-lite.mp4" type="video/mp4" media="(max-width:768px)">
+              <source src="assets/video/home-piazza-ultra.mp4" type="video/mp4" media="(max-width:768px)">
               <source src="assets/video/home-piazza.mp4" type="video/mp4">
             </video>
-            <button class="pv-play" aria-label="播放视频">
-              <span class="pv-play__circle">
-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 5.14v13.72a1 1 0 001.5.86l10-6.86a1 1 0 000-1.72l-10-6.86a1 1 0 00-1.5.86z" fill="currentColor"/></svg>
-              </span>
-            </button>
+            <div class="pv-controls">
+              <button class="pv-play" aria-label="播放视频">
+                <span class="pv-play__circle">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 5.14v13.72a1 1 0 001.5.86l10-6.86a1 1 0 000-1.72l-10-6.86a1 1 0 00-1.5.86z" fill="currentColor"/></svg>
+                </span>
+              </button>
+              <div class="pv-progress" role="progressbar" aria-label="播放进度">
+                <div class="pv-progress__buffer"></div>
+                <div class="pv-progress__played"></div>
+                <div class="pv-progress__thumb"></div>
+              </div>
+              <span class="pv-time">0:00 / 0:00</span>
+            </div>
           </div>
       </div>
     </div>
