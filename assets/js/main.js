@@ -139,13 +139,36 @@
   });
 })();
 
-/* ---------- 首页视频点击播放 ---------- */
+/* ---------- 首页视频点击播放 + 进度条 ---------- */
 (function(){
   var pv=document.querySelector('.park_video');
   if(!pv)return;
   var vid=pv.querySelector('video');
   var btn=pv.querySelector('.pv-play');
-  if(!vid||!btn)return;
+  var prog=pv.querySelector('.pv-progress');
+  var played=pv.querySelector('.pv-progress__played');
+  var buffer=pv.querySelector('.pv-progress__buffer');
+  var thumb=pv.querySelector('.pv-progress__thumb');
+  var timeEl=pv.querySelector('.pv-time');
+  if(!vid||!btn||!prog)return;
+
+  function fmt(s){if(isNaN(s))return '0:00';var m=Math.floor(s/60),sec=Math.floor(s%60);return m+':'+(sec<10?'0':'')+sec}
+  function updateProgress(){
+    if(vid.duration){
+      var pct=(vid.currentTime/vid.duration)*100;
+      played.style.width=pct+'%';
+      thumb.style.left=pct+'%';
+      timeEl.textContent=fmt(vid.currentTime)+' / '+fmt(vid.duration);
+    }
+  }
+  function updateBuffer(){
+    if(vid.buffered.length&&vid.duration){
+      var end=vid.buffered.end(vid.buffered.length-1);
+      buffer.style.width=(end/vid.duration*100)+'%';
+    }
+  }
+
+  /* 播放/暂停 */
   pv.addEventListener('click',function(e){
     if(e.target===btn||e.target.closest('.pv-play')||e.target===pv||e.target===vid){
       if(vid.paused){vid.play();btn.classList.add('playing');}
@@ -154,4 +177,29 @@
   });
   vid.addEventListener('ended',function(){btn.classList.remove('playing');});
   vid.addEventListener('pause',function(){btn.classList.remove('playing');});
+
+  /* 进度条更新 */
+  vid.addEventListener('timeupdate',updateProgress);
+  vid.addEventListener('progress',updateBuffer);
+
+  /* 进度条拖拽跳转 */
+  var seeking=false;
+  prog.addEventListener('mousedown',function(e){seeking=true;seek(e);});
+  document.addEventListener('mousemove',function(e){if(seeking)seek(e);});
+  document.addEventListener('mouseup',function(){if(seeking){seeking=false;if(!vid.paused)vid.play();}});
+  prog.addEventListener('touchstart',function(e){seeking=true;seek(e.touches[0]);},{passive:true});
+  document.addEventListener('touchmove',function(e){if(seeking)seek(e.touches[0]);},{passive:true});
+  document.addEventListener('touchend',function(){if(seeking){seeking=false;if(!vid.paused)vid.play();}});
+
+  function seek(e){
+    var rect=prog.getBoundingClientRect();
+    var pct=Math.max(0,Math.min(1,(e.clientX-rect.left)/rect.width));
+    if(vid.duration)vid.currentTime=pct*vid.duration;
+    played.style.width=(pct*100)+'%';
+    thumb.style.left=(pct*100)+'%';
+    timeEl.textContent=fmt(vid.currentTime)+' / '+fmt(vid.duration);
+  }
+
+  /* 初始化时间显示 */
+  vid.addEventListener('loadedmetadata',function(){timeEl.textContent='0:00 / '+fmt(vid.duration);});
 })();
