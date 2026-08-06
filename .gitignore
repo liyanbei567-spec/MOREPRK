@@ -1,0 +1,9 @@
+# 编辑器
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 构建产物（如有缓存）
+.cache/
